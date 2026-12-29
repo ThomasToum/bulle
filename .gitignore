@@ -1,0 +1,6 @@
+build/
+tinyasr/target/
+*.p12
+*.jks
+*.apk
+.DS_Store
